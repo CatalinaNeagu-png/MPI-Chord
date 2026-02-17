@@ -1,0 +1,13 @@
+# Executabile C și obiecte
+*.o
+*.out
+nume_executabil_aici
+
+# Python (pentru folderul checker)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Docker & OS
+.DS_Store
+.vscode/
